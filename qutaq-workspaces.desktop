@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Workspaces
+Name[ru]=Рабочие столы
+Name[uk]=Робочі столи
+Comment=Configure workspace settings
+Comment[ru]=Настройка рабочих столов
+Comment[uk]=Налаштування робочих столів
+Exec=qutaq-workspaces
+TryExec=qutaq-workspaces
+Icon=preferences-desktop-virtual-desktops
+Terminal=false
+StartupNotify=true
+Categories=Settings;DesktopSettings;
