@@ -31,7 +31,7 @@ LAUNCHER_CONF_PATH = (
 )
 
 LABWC_RC_PATH = (
-    Path.home() / ".config" / "labwc" / "rc.xml"
+    Path.home() / ".config" / "qutaq" / "labwc" / "rc.xml"
 )
 
 
